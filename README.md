@@ -1,5 +1,8 @@
 # StupidFlander's FFX Lightning Dodger
 
+## Installation
+Download from the Releases page [here](https://github.com/Flanderworks/FFXLightningDodger/releases) and run the .exe
+
 ## Demonstration Video
 Watch a demonstration video [here](https://youtu.be/hMq1XTSaf0Q) on YouTube.
 
